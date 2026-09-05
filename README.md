@@ -1,16 +1,18 @@
-## Hi there 👋
+### ¡Hola! Soy Wirjin Daniel 👋
 
-<!--
-**WirjinDaniel/Wirjindaniel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🖥️ Analista de Sistemas Informáticos | Full-Stack Developer
 
-Here are some ideas to get you started:
+Desarrollo soluciones empresariales con **Python, Django REST Framework, React y Next.js**. 
+Actualmente trabajo en sistemas institucionales (gestión de viáticos, control de activos) 
+y en proyectos propios de inventario y control de negocio.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+🔭 **En qué estoy trabajando:**
+- Sistema de gestión de viáticos institucional
+- Sistema de control de inventario, ventas y caja
+- Mi portafolio profesional
+
+🛠️ **Stack:**
+`Python` `Django REST Framework` `Next.js` `TypeScript` `SQL Server` `Redis` `Celery`
+
+⭐ Explora mis repos destacados abajo.
 -->
